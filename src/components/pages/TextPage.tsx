@@ -13,7 +13,7 @@ interface TextPageProps {
 
 export default function TextPage({ config, content, embedded = false }: TextPageProps) {
     const isCv = config.source === 'cv.md';
-    const pdfUrl = '/CV_Hao_Huang.pdf?v=20261102-eucml-published';
+    const pdfUrl = '/CV_Hao_Huang.pdf?v=20261130-idpl-published';
 
     return (
         <motion.div
