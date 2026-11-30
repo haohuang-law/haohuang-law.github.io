@@ -15,3 +15,10 @@ export function formatPublicationVenue(
   const pages = publication.pages?.replace(/--/g, '–') || '';
   return [volume, journal, pages, `(${publication.year})`].filter(Boolean).join(' ');
 }
+
+/** Prefer the publisher/article URL; resolve DOI only when no URL is supplied. */
+export function getPublicationLink(
+  publication: Pick<Publication, 'url' | 'doi'>
+): string | undefined {
+  return publication.url || (publication.doi ? `https://doi.org/${publication.doi}` : undefined);
+}
