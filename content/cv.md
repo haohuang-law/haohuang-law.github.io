@@ -29,7 +29,7 @@ Bachelor of Arts (B.A.), June 2021
 
 *Social Media Reckonings and the Law of Conservation of Legal Effects* (with Frank Pasquale), 15 *Journal of European Consumer and Market Law* 235 (2026).
 
-*Detector and Interpreter: Two Roles of Individuals in the Enforcement of Chinese Data Privacy Law*, *International Data Privacy Law*, forthcoming.
+*Detector and Interpreter: Two Roles of Individuals in the Enforcement of Chinese Data Privacy Law*, 16 *International Data Privacy Law* ipag026 (2026).
 
 *Same Text, Different Meaning: China’s Risk-Based Approach to Data Protection* (with Xiaodong Ding, Yeliang Wang, Zhengyu Shi), 12 *Humanities and Social Sciences Communications*, Article no. 1821 (2025).
 
