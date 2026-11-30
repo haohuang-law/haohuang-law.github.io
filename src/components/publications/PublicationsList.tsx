@@ -15,6 +15,7 @@ import { PublicationPageConfig } from '@/types/page';
 import { cn } from '@/lib/utils';
 import { useMessages } from '@/lib/i18n/useMessages';
 import FormattedBibTeXText from './FormattedBibTeXText';
+import { formatPublicationVenue } from '@/lib/publicationCitation';
 
 interface PublicationsListProps {
     config: PublicationPageConfig;
@@ -396,17 +397,7 @@ export default function PublicationsList({
                                             </p>
 
                                             <p className="text-sm font-medium text-neutral-800 dark:text-neutral-600 mb-3">
-                                                {publication.type ===
-                                                'preprint'
-                                                    ? publication.journal ||
-                                                      publication.conference
-                                                    : `${
-                                                          publication.journal ||
-                                                          publication.conference ||
-                                                          ''
-                                                      } ${
-                                                          publication.year
-                                                      }`}
+                                                {formatPublicationVenue(publication)}
                                             </p>
 
                                             {publication.description && (
