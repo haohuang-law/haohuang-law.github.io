@@ -15,7 +15,7 @@ import { PublicationPageConfig } from '@/types/page';
 import { cn } from '@/lib/utils';
 import { useMessages } from '@/lib/i18n/useMessages';
 import FormattedBibTeXText from './FormattedBibTeXText';
-import { formatPublicationVenue } from '@/lib/publicationCitation';
+import { formatPublicationVenue, getPublicationLink } from '@/lib/publicationCitation';
 
 interface PublicationsListProps {
     config: PublicationPageConfig;
@@ -409,14 +409,14 @@ export default function PublicationsList({
                                             )}
 
                                             <div className="flex flex-wrap gap-2 mt-auto">
-                                                {publication.doi && (
+                                                {getPublicationLink(publication) && (
                                                     <a
-                                                        href={`https://doi.org/${publication.doi}`}
+                                                        href={getPublicationLink(publication)}
                                                         target="_blank"
                                                         rel="noopener noreferrer"
                                                         className="inline-flex items-center px-3 py-1 rounded-md text-xs font-medium bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-300 hover:bg-accent hover:text-white transition-colors"
                                                     >
-                                                        DOI
+                                                        Link
                                                     </a>
                                                 )}
 
